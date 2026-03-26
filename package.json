@@ -1,0 +1,19 @@
+{
+  "name": "performance-tests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/run-lighthouse.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "csv-writer": "^1.6.0",
+    "dotenv": "^17.3.1",
+    "lighthouse": "^12.8.2",
+    "puppeteer": "^24.38.0"
+  }
+}
