@@ -1,0 +1,58 @@
+[
+  {
+    "type": "email",
+    "name": "identifier",
+    "id": "identifierId",
+    "placeholder": "",
+    "className": "whsOnd zHQkBf"
+  },
+  {
+    "type": "password",
+    "name": "hiddenPassword",
+    "id": "",
+    "placeholder": "",
+    "className": "Hvu6D"
+  },
+  {
+    "type": "text",
+    "name": "ca",
+    "id": "ca",
+    "placeholder": "",
+    "className": "whsOnd zHQkBf"
+  },
+  {
+    "type": "hidden",
+    "name": "ct",
+    "id": "ct",
+    "placeholder": "",
+    "className": ""
+  },
+  {
+    "type": "hidden",
+    "name": "usi",
+    "id": "",
+    "placeholder": "",
+    "className": ""
+  },
+  {
+    "type": "hidden",
+    "name": "domain",
+    "id": "",
+    "placeholder": "",
+    "className": ""
+  },
+  {
+    "type": "hidden",
+    "name": "region",
+    "id": "",
+    "placeholder": "",
+    "className": ""
+  },
+  {
+    "type": "hidden",
+    "name": "",
+    "id": "fidoUserHandle",
+    "placeholder": "",
+    "className": ""
+  }
+]

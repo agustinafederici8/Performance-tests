@@ -1,0 +1,30 @@
+[
+  {
+    "tag": "BUTTON",
+    "text": "Continuar con Google",
+    "type": "button",
+    "className": "flex flex-row items-center gap-2 justify-center transition-colors duration-200 ease-in-out text-sm font-semibold bg-white text-neutral-default border-2 border-neutral-hovered hover:bg-neutral-subtle disabled:cursor-not-allowed disabled:bg-neutral-disabled px-4 h-[40px] py-2 rounded-[8px] w-full",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "text": "Continuar con Microsoft",
+    "type": "button",
+    "className": "flex flex-row items-center gap-2 justify-center transition-colors duration-200 ease-in-out text-sm font-semibold bg-white text-neutral-default border-2 border-neutral-hovered hover:bg-neutral-subtle disabled:cursor-not-allowed disabled:bg-neutral-disabled px-4 h-[40px] py-2 rounded-[8px] w-full",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "text": "Continuar con email",
+    "type": "button",
+    "className": "flex flex-row items-center gap-2 justify-center transition-colors duration-200 ease-in-out text-sm font-semibold bg-white text-neutral-default border-2 border-neutral-hovered hover:bg-neutral-subtle disabled:cursor-not-allowed disabled:bg-neutral-disabled px-4 h-[40px] py-2 rounded-[8px] w-full",
+    "id": ""
+  },
+  {
+    "tag": "BUTTON",
+    "text": "Continuar con identificación personal",
+    "type": "button",
+    "className": "flex flex-row items-center gap-2 justify-center transition-colors duration-200 ease-in-out text-sm font-semibold bg-white text-neutral-default border-2 border-neutral-hovered hover:bg-neutral-subtle disabled:cursor-not-allowed disabled:bg-neutral-disabled px-4 h-[40px] py-2 rounded-[8px] w-full",
+    "id": ""
+  }
+]

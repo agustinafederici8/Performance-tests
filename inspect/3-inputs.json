@@ -1,0 +1,9 @@
+[
+  {
+    "type": "text",
+    "name": "email",
+    "id": "",
+    "placeholder": "Ingrese su email",
+    "className": "flex w-full rounded-md text-neutral focus:outline-none py-3 border-none bg-neutral-subtle text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground disabled:cursor-not-allowed disabled:opacity-50"
+  }
+]
